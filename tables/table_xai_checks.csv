@@ -1,0 +1,5 @@
+Model,Hours,Completeness median |error| (MW),Spearman IG vs occlusion (30 features),Spearman group share vs XGBoost,Top feature,Top occlusion feature
+PatchTST_BN_s42,2000,0.018,0.681,0.771,Demand t-1,Demand t-1
+iTransformer_BN_s42,2000,0.02,0.564,0.771,Demand t-1,Demand t-1
+CNN-BiLSTM_noBN_s42,2000,12.214,0.836,0.886,Demand t-1,Demand t-1
+BiGRU_noBN_s43,2000,0.075,0.77,0.714,Demand t-1,Demand t-1

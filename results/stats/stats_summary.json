@@ -1,0 +1,118 @@
+{
+  "reference_model": "PatchTST",
+  "n_test_hours": 14142,
+  "rmse": {
+    "PatchTST": 202.99,
+    "Transformer ensemble": 203.18,
+    "iTransformer": 215.37,
+    "CNN-BiLSTM": 222.05,
+    "BiGRU": 228.2,
+    "XGBoost": 308.14,
+    "Random Forest": 318.59,
+    "ElasticNet": 368.33,
+    "Persistence (t-1)": 483.94,
+    "Seasonal naive (t-24)": 903.6
+  },
+  "vs_reference": {
+    "Transformer ensemble": {
+      "ΔRMSE vs ref": 0.191649,
+      "ΔRMSE 95% CI low": -1.497322,
+      "ΔRMSE 95% CI high": 1.738932,
+      "DM (squared)": -0.277132,
+      "p DM (Holm)": 0.781679,
+      "p Wilcoxon daily (Holm)": 0.536702
+    },
+    "iTransformer": {
+      "ΔRMSE vs ref": 12.380195,
+      "ΔRMSE 95% CI low": 8.640943,
+      "ΔRMSE 95% CI high": 15.712167,
+      "DM (squared)": -8.415527,
+      "p DM (Holm)": 0.0,
+      "p Wilcoxon daily (Holm)": 0.0
+    },
+    "CNN-BiLSTM": {
+      "ΔRMSE vs ref": 19.058344,
+      "ΔRMSE 95% CI low": 15.049218,
+      "ΔRMSE 95% CI high": 23.057127,
+      "DM (squared)": -10.062767,
+      "p DM (Holm)": 0.0,
+      "p Wilcoxon daily (Holm)": 0.0
+    },
+    "BiGRU": {
+      "ΔRMSE vs ref": 25.209327,
+      "ΔRMSE 95% CI low": 19.359178,
+      "ΔRMSE 95% CI high": 31.362104,
+      "DM (squared)": -11.706254,
+      "p DM (Holm)": 0.0,
+      "p Wilcoxon daily (Holm)": 0.0
+    },
+    "XGBoost": {
+      "ΔRMSE vs ref": 105.150881,
+      "ΔRMSE 95% CI low": 88.724514,
+      "ΔRMSE 95% CI high": 123.676882,
+      "DM (squared)": -16.48563,
+      "p DM (Holm)": 0.0,
+      "p Wilcoxon daily (Holm)": 0.0
+    },
+    "Random Forest": {
+      "ΔRMSE vs ref": 115.598218,
+      "ΔRMSE 95% CI low": 105.074246,
+      "ΔRMSE 95% CI high": 125.165749,
+      "DM (squared)": -29.434775,
+      "p DM (Holm)": 0.0,
+      "p Wilcoxon daily (Holm)": 0.0
+    },
+    "ElasticNet": {
+      "ΔRMSE vs ref": 165.335187,
+      "ΔRMSE 95% CI low": 153.42482,
+      "ΔRMSE 95% CI high": 177.412453,
+      "DM (squared)": -31.712526,
+      "p DM (Holm)": 0.0,
+      "p Wilcoxon daily (Holm)": 0.0
+    },
+    "Persistence (t-1)": {
+      "ΔRMSE vs ref": 280.948116,
+      "ΔRMSE 95% CI low": 269.934173,
+      "ΔRMSE 95% CI high": 292.487064,
+      "DM (squared)": -74.391064,
+      "p DM (Holm)": 0.0,
+      "p Wilcoxon daily (Holm)": 0.0
+    },
+    "Seasonal naive (t-24)": {
+      "ΔRMSE vs ref": 700.612492,
+      "ΔRMSE 95% CI low": 623.076872,
+      "ΔRMSE 95% CI high": 782.9255,
+      "DM (squared)": -13.992764,
+      "p DM (Holm)": 0.0,
+      "p Wilcoxon daily (Holm)": 0.0
+    }
+  },
+  "bn_ablation": {
+    "PatchTST": {
+      "Δ (BN - noBN)": -3.946936,
+      "DM (BN vs noBN)": -3.078251,
+      "p (Holm)": 0.004164
+    },
+    "iTransformer": {
+      "Δ (BN - noBN)": -38.267845,
+      "DM (BN vs noBN)": -16.306368,
+      "p (Holm)": 0.0
+    },
+    "CNN-BiLSTM": {
+      "Δ (BN - noBN)": 8.332132,
+      "DM (BN vs noBN)": 5.6274,
+      "p (Holm)": 0.0
+    },
+    "BiGRU": {
+      "Δ (BN - noBN)": 1.814931,
+      "DM (BN vs noBN)": -0.017834,
+      "p (Holm)": 0.985771
+    }
+  },
+  "settings": {
+    "hac_lag": 24,
+    "hac_lag_robust": 168,
+    "block": 168,
+    "n_boot": 2000
+  }
+}

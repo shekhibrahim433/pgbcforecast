@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Forecasting Electricity Demand Under Severe Load Shedding: code and results"
+abstract: "Code, trained models and predictions for an explainable and statistically validated benchmark of one-hour-ahead electricity demand forecasting on the Bangladesh national grid (PGCB), April 2015 to March 2026."
+authors:
+  - family-names: Shekh
+    given-names: Md Ibrahim
+    affiliation: "Department of Chemical Engineering, Bangladesh University of Engineering and Technology"
+  - family-names: Rafi
+    given-names: Rakibul Hasan
+    affiliation: "Department of Chemical Engineering, Bangladesh University of Engineering and Technology"
+version: 1.0.0
+date-released: 2026-10-18
+license: MIT
+keywords:
+  - short-term load forecasting
+  - load shedding
+  - PatchTST
+  - explainable artificial intelligence
+  - Diebold-Mariano test
+  - Bangladesh
+references:
+  - type: dataset
+    title: "Hourly Electricity Generation, Demand, Load Shedding, and Fuel Mix Dataset for Bangladesh (2015-2026)"
+    authors:
+      - family-names: Shekh
+        given-names: Md Ibrahim
+      - family-names: Rafi
+        given-names: Rakibul Hasan
+    publisher:
+      name: Mendeley Data
+    doi: 10.17632/vpk8spw2mm.1

@@ -1,0 +1,31 @@
+Feature,PatchTST,iTransformer,CNN-BiLSTM,BiGRU,XGBoost
+Demand t-1,1,1,1,1,1
+Demand mean 24 h,2,3,9,7,12
+Demand mean 168 h,3,2,13,5,5
+Coal t-1,4,6,6,6,8
+Demand t-2,5,5,5,8,4
+Demand t-24,6,7,2,2,2
+Demand t-3,7,8,7,9,15
+Demand t-48,8,10,3,3,3
+Weekday (sin),9,16,26,15,14
+Weekday (cos),10,14,19,28,19
+Hour (cos),11,4,14,11,7
+Demand t-168,12,12,4,4,10
+Weekend,13,13,16,23,25
+Shedding share 168 h,14,11,10,10,23
+Hour (sin),15,9,8,17,6
+Liquid fuel t-1,16,15,15,12,11
+Ramadan,17,27,17,26,28
+Solar + wind t-1,18,18,12,16,16
+Month (cos),19,21,24,14,21
+Gas t-1,20,17,21,19,13
+Month (sin),21,19,22,13,18
+Demand std 24 h,22,28,11,21,20
+Shedding flag t-1,23,26,25,25,30
+Hydro t-1,24,23,27,29,26
+Temperature,25,20,18,18,9
+Imports t-1,26,22,28,24,22
+Humidity,27,29,23,22,24
+Heat index,28,25,20,20,17
+Shedding t-1,29,24,29,27,29
+Holiday,30,30,30,30,27

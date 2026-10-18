@@ -1,0 +1,5 @@
+Model,BN,noBN,Change (BN - noBN)
+iTransformer,217.1,255.3,-38.3
+PatchTST,203.8,207.8,-3.9
+CNN-BiLSTM,232.0,223.6,8.3
+BiGRU,233.3,231.5,1.8

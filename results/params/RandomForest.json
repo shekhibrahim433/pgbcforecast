@@ -1,0 +1,9 @@
+{
+  "n_estimators": 400,
+  "max_depth": 20,
+  "min_samples_leaf": 1,
+  "max_features": 0.9296372175650238,
+  "max_samples": 0.6008996786009155,
+  "val_rmse": 340.42630954519245,
+  "n_trials": 14
+}

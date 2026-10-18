@@ -1,0 +1,10 @@
+Response,Term,Estimate,HAC SE,z,p-value
+Demand,"Temperature slope, no shedding (MW per deg C)",243.5,9.65,25.23,1.896e-140
+Demand,Change in slope during shedding (MW per deg C),27.4,6.543,4.188,2.815e-05
+Demand,Temperature slope during shedding (MW per deg C),270.9,10.99,24.64,4.475e-134
+Served load,"Temperature slope, no shedding (MW per deg C)",227.8,9.473,24.05,8.905e-128
+Served load,Change in slope during shedding (MW per deg C),-3.814,6.256,-0.6097,0.5421
+Served load,Temperature slope during shedding (MW per deg C),224,10.38,21.57,3.527e-103
+Shortfall,"Temperature slope, no shedding (MW per deg C)",14.78,2.847,5.192,2.079e-07
+Shortfall,Change in slope during shedding (MW per deg C),29.42,3.097,9.5,2.104e-21
+Shortfall,Temperature slope during shedding (MW per deg C),44.2,5.176,8.541,1.336e-17

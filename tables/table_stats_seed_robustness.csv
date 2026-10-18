@@ -1,0 +1,5 @@
+Model,Seeds,Best seed,Worst seed,Seeds beating XGBoost
+PatchTST_BN,3,200.9,207.7,3/3
+iTransformer_BN,5,212.7,226.8,5/5
+CNN-BiLSTM_noBN,3,222.1,226.2,3/3
+BiGRU_noBN,3,228.2,236.4,3/3

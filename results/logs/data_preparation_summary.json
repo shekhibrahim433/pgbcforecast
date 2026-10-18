@@ -1,0 +1,115 @@
+{
+  "n_hours": 95477,
+  "n_features": 30,
+  "features": [
+    "demand_lag_1h",
+    "demand_lag_2h",
+    "demand_lag_3h",
+    "demand_lag_24h",
+    "demand_lag_48h",
+    "demand_lag_168h",
+    "demand_roll_mean_24h",
+    "demand_roll_std_24h",
+    "demand_roll_mean_168h",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "month_sin",
+    "month_cos",
+    "is_weekend",
+    "is_holiday",
+    "is_ramadan",
+    "temp_c",
+    "humidity_pct",
+    "heat_index_c",
+    "gas_lag1h",
+    "liquid_fuel_lag1h",
+    "coal_total_lag1h",
+    "hydro_lag1h",
+    "solar_wind_lag1h",
+    "imports_total_lag1h",
+    "load_shedding_lag1h",
+    "shed_flag_lag1h",
+    "shed_rate_168h"
+  ],
+  "usable_hours": {
+    "train": 71311,
+    "val": 4171,
+    "test": 14142
+  },
+  "first_reported": {
+    "solar": "2017-09-20 07:00:00",
+    "wind": "2023-06-01 07:00:00",
+    "india_adani": "2024-08-28 01:00:00",
+    "nepal": "2024-11-14 19:00:00"
+  },
+  "half_hour_rows_removed": 4439,
+  "missing_hours_on_grid": 4982,
+  "quality": {
+    "generation_mw": {
+      "out_of_bounds": 8,
+      "interpolated": 4324,
+      "still_missing": 666
+    },
+    "demand_mw": {
+      "out_of_bounds": 12,
+      "spikes": 94,
+      "interpolated": 4422,
+      "still_missing": 666
+    },
+    "load_shedding": {
+      "out_of_bounds": 11,
+      "interpolated": 4327,
+      "still_missing": 666
+    },
+    "gas": {
+      "out_of_bounds": 24,
+      "interpolated": 4340,
+      "still_missing": 666
+    },
+    "liquid_fuel": {
+      "out_of_bounds": 31,
+      "interpolated": 4347,
+      "still_missing": 666
+    },
+    "coal": {
+      "out_of_bounds": 7
+    },
+    "hydro": {
+      "out_of_bounds": 55,
+      "interpolated": 4371,
+      "still_missing": 666
+    },
+    "solar": {
+      "out_of_bounds": 3
+    },
+    "wind": {
+      "out_of_bounds": 2
+    },
+    "india_bheramara_hvdc": {
+      "out_of_bounds": 20
+    },
+    "india_tripura": {
+      "out_of_bounds": 25
+    },
+    "india_adani": {
+      "out_of_bounds": 5
+    },
+    "nepal": {
+      "out_of_bounds": 0
+    },
+    "coal_total": {
+      "interpolated": 4328,
+      "still_missing": 666
+    },
+    "solar_wind": {
+      "interpolated": 3313,
+      "still_missing": 75
+    },
+    "imports_total": {
+      "interpolated": 4366,
+      "still_missing": 677
+    }
+  }
+}
